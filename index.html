@@ -507,7 +507,7 @@ applyStateToUI();
 const by=id=>document.getElementById(id), KEY='case247-sop01-appointments-v1', LEADS='sop_leads_v1';
 const read=(k,f)=>{try{const v=JSON.parse(localStorage.getItem(k)||'null');return v??f}catch{return f}};
 const leads=()=>{const v=read(LEADS,[]);return Array.isArray(v)?v.filter(x=>x&&x.consent===true&&typeof x.phone==='string'&&typeof x.date==='string'):[]};
-const ref=x=>'SOP-'+x.date+'-'+String(x.phone).replace(/[^0-9+]/g,'');
+const ref=x=>{let a=2166136261,b=5381;for(const c of x.date+'|'+x.phone){a=Math.imul(a^c.charCodeAt(0),16777619);b=Math.imul(b,33)^c.charCodeAt(0)}return 'SOP-'+x.date.slice(0,10)+'-'+(a>>>0).toString(36)+'-'+(b>>>0).toString(36)};
 const mask=x=>String(x).replace(/.(?=.{4})/g,'•');
 const list=()=>{const v=read(KEY,[]);return Array.isArray(v)?v:[]};
 const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
