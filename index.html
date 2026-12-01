@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <title>Dashboard Operativa SOP 01</title>
-  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=70WoeJ_dtwIjN-wlANwV93G1brMjahMXAMcQ15cx1K2jzr1Sn53uUNpoLXt3RydmjTtVL-tC8tUnQCc6m2lhm1kPTgvCECui7NVaslEoFUs" charset="UTF-8"></script><style>
+  <style>
     :root{--bg:#0b0f14;--card:#121925;--muted:#9fb0c3;--text:#e9f0f7;--accent:#4dd4ff;--good:#22c55e;--warn:#f59e0b;--bad:#ef4444;--line:#223044;}
     *{box-sizing:border-box}
     body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:linear-gradient(180deg,#070a0f,#0b0f14);color:var(--text)}
@@ -63,7 +63,7 @@
     .footer{margin-top:16px;color:var(--muted);font-size:12px;text-align:center}
   </style>
 <link rel="stylesheet" href="case247-design.css?v=20261103-unified"></head>
-<body class="case247-unified"><header id="case247-site-header"><div class="case247-header-inner"><a class="case247-brand" href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/">CASE IN <em>PUBBLICITÀ 24/7</em><span class="case247-partner">Partner immobiliare · La Sacra Immobiliare</span></a><div class="case247-toplinks"><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/guide.html">Guide per vendere</a><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/campagne/case247/richieste-immobili/">Vendi il tuo immobile</a></div></div><nav class="case247-menu" aria-label="Navigazione principale"><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/">Home</a><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/immobili/">Immobili</a><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/campagne/">Guide e servizi</a><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/agenzie-partner/">Partner</a><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/gestione/">Gestione</a></nav></header>
+<body class="case247-unified"><nav id="sop-ecosystem" aria-label="Ecosistema operativo SOP" style="position:sticky;top:0;z-index:30;background:#111827;color:#f9fafb;border-bottom:2px solid #2563eb;padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;font:14px/1.5 system-ui,sans-serif"><span><strong>SOP 01 v1.4</strong> · 09:00 Presidio + PDF → 09:30–12:30 Acquisizione 50/10 → 15:30–18:30 Follow-up → 18:30–19:00 Pianificazione</span><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/gestione/ztd/#calendario" style="color:white;background:#2563eb;border-radius:6px;padding:8px 12px;text-decoration:none;font-weight:600">Vai a Regia ZTD &amp; Agenda</a></nav><header id="case247-site-header"><div class="case247-header-inner"><a class="case247-brand" href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/">CASE IN <em>PUBBLICITÀ 24/7</em><span class="case247-partner">Partner immobiliare · La Sacra Immobiliare</span></a><div class="case247-toplinks"><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/guide.html">Guide per vendere</a><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/campagne/case247/richieste-immobili/">Vendi il tuo immobile</a></div></div><nav class="case247-menu" aria-label="Navigazione principale"><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/">Home</a><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/immobili/">Immobili</a><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/campagne/">Guide e servizi</a><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/agenzie-partner/">Partner</a><a href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/gestione/">Gestione</a></nav></header>
 <div class="wrap">
   <div class="topbar">
     <div class="title">
@@ -251,7 +251,7 @@
     </div>
   </div>
 
-  <div class="footer">Dashboard SOP — offline, dati salvati sul dispositivo.</div>
+  <section class="block" id="sop-ztd-appointments" aria-labelledby="sop-ztd-heading"><h2 id="sop-ztd-heading">Passaggio a ZTD · registro appuntamenti e richiami</h2><p class="muted">Seleziona un lead con consenso registrato. Il consenso al materiale non autorizza automaticamente chiamate o passaggi all'agenzia. Registra soltanto attività richieste o autorizzate, con prova. Visite e trattative sono di competenza di La Sacra.</p><form id="sop-ztd-form"><div class="row"><div class="field"><label for="sop-ztd-ref">Lead PDF</label><select id="sop-ztd-ref" required></select></div><div class="field"><label for="sop-ztd-date">Data</label><input id="sop-ztd-date" type="date" required></div><div class="field"><label for="sop-ztd-time">Ora</label><input id="sop-ztd-time" type="time" required></div><div class="field"><label for="sop-ztd-kind">Attività</label><select id="sop-ztd-kind"><option value="followup">Richiamo autorizzato / confronto informativo</option><option value="agency">Appuntamento richiesto con La Sacra</option></select></div><div class="field"><label for="sop-ztd-proof">Riferimento alla prova dell'autorizzazione specifica (non testo sensibile)</label><input id="sop-ztd-proof" maxlength="160" required placeholder="Es. richiesta del cliente, riferimento registro"></div></div><button class="btn" type="submit">Registra in agenda condivisa</button> <a class="btn secondary" href="https://josephsocialmedia2-spec.github.io/joseph-link-in-bio-Copia/gestione/ztd/#qualifica-domande">Apri qualifica ZTD</a></form><p id="sop-ztd-status" role="status" class="muted"></p><div id="sop-ztd-list"></div></section><div class="footer">Dashboard SOP — offline, dati salvati sul dispositivo.</div>
 </div>
 
 <script>
@@ -502,5 +502,19 @@ setDateHeader();
 Object.keys(fields).forEach(bindField);
 applyStateToUI();
 </script>
-</body>
+<script id="sop-ztd-bridge">
+(()=>{'use strict';
+const by=id=>document.getElementById(id), KEY='case247-sop01-appointments-v1', LEADS='sop_leads_v1';
+const read=(k,f)=>{try{const v=JSON.parse(localStorage.getItem(k)||'null');return v??f}catch{return f}};
+const leads=()=>{const v=read(LEADS,[]);return Array.isArray(v)?v.filter(x=>x&&x.consent===true&&typeof x.phone==='string'&&typeof x.date==='string'):[]};
+const ref=x=>'SOP-'+x.date+'-'+String(x.phone).replace(/[^0-9+]/g,'');
+const mask=x=>String(x).replace(/.(?=.{4})/g,'•');
+const list=()=>{const v=read(KEY,[]);return Array.isArray(v)?v:[]};
+const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const say=s=>by('sop-ztd-status').textContent=s;
+const render=()=>{const select=by('sop-ztd-ref'),old=select.value;select.replaceChildren(new Option('Seleziona un lead',''));const map=new Map(leads().map(x=>[ref(x),x]));for(const [id,x] of map)select.add(new Option(mask(x.phone)+' · '+x.date.slice(0,10),id));if(map.has(old))select.value=old;const out=by('sop-ztd-list');out.replaceChildren();for(const a of list().filter(x=>x&&x.status==='active'&&map.has(x.leadRef)).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time))){const row=document.createElement('div');row.className='task';const label=document.createElement('span');label.textContent=a.date+' '+a.time+' · '+(a.kind==='agency'?'Richiesta appuntamento La Sacra':'Richiamo autorizzato')+' · '+mask(map.get(a.leadRef).phone);const b=document.createElement('button');b.type='button';b.className='btn secondary';b.textContent='Annulla';b.onclick=()=>{try{localStorage.setItem(KEY,JSON.stringify(list().map(x=>x.id===a.id?{...x,status:'cancelled'}:x)));render();say('Appuntamento annullato.')}catch{say('Impossibile salvare.')}};row.append(label,b);out.append(row)}};
+by('sop-ztd-date').value=today();by('sop-ztd-form').addEventListener('submit',e=>{e.preventDefault();const leadRef=by('sop-ztd-ref').value,date=by('sop-ztd-date').value,time=by('sop-ztd-time').value,kind=by('sop-ztd-kind').value,proof=by('sop-ztd-proof').value.trim();if(!leads().some(x=>ref(x)===leadRef)||!date||!time||!proof||!['followup','agency'].includes(kind)){say('Verifica tutti i campi e il consenso attivo.');return}const rows=list();if(rows.some(x=>x.status==='active'&&x.leadRef===leadRef&&x.date===date&&x.time===time&&x.kind===kind)){say('Attività già registrata.');return}try{localStorage.setItem(KEY,JSON.stringify([...rows,{id:crypto.randomUUID(),leadRef,date,time,kind,proof,status:'active',createdAt:new Date().toISOString()}]));by('sop-ztd-proof').value='';render();say('Registrato. Visibile in ZTD sullo stesso browser.')}catch{say('Salvataggio non riuscito. Nessun dato trasmesso.')}});
+by('saveLeadBtn').addEventListener('click',render);window.addEventListener('storage',e=>{if([KEY,LEADS,null].includes(e.key))render()});window.addEventListener('pageshow',render);render();
+})();
+</script></body>
 </html>
